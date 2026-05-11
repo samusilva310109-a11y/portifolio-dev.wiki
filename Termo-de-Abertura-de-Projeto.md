@@ -34,17 +34,17 @@ Promover a imagem profissional do desenvolvedor apresentando projetos realizados
 
 O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem sobre o profissional e seus projetos e cursos:
 
-> Header - deve conter nome do profissional e navegações entre secções
+* > Header - deve conter nome do profissional e navegações entre secções
 
-> Hero - área responsável por apresentar brevemente o profissional
+* > Hero - área responsável por apresentar brevemente o profissional
 
-> Secção 1 - área responsável por apresentar habilidades e Stacks
+* > Secção 1 - área responsável por apresentar habilidades e Stacks
 
-> Secção 2 - área responsável por apresentar projetos como API's com breve descrição
+* > Secção 2 - área responsável por apresentar projetos como API's com breve descrição
 
-> Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
+* > Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
 
-> Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
+* > Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
 
 # 4.1 Principais requisitos
 
@@ -54,6 +54,34 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
 
 `RF-02: O portifólio conterá as seguintes secções: Header, Hero, Secções 1, 2 e 3, Footer`
 
+## 5.1 Equipe de Projeto
+
+<table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Função</th>
+                <th>Responsábilidade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Samuel Silva</td>
+                <td>Dev. Front-end</td>
+                <td>Desenvolver a página do portifólio em HTML, CSS e Javascript</td>
+            </tr>
+            <tr>
+                <td>Samuel Silva</td>
+                <td>Design</td>
+                <td>Idealizar o layout da página</td>
+            </tr>
+            <tr>
+                <td>Samuel Silva</td>
+                <td>Project Owner</td>
+                <td>Oferecer informações de como deve ser o projeto e seus requisitos</td>
+            </tr>
+        </tbody>
+    </table>
 
 
 
