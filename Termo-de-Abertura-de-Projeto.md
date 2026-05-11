@@ -35,6 +35,7 @@ Promover a imagem profissional do desenvolvedor apresentando projetos realizados
 O portifólio conterá as seguintes secções:
 
 > Header - deve conter nome do profissional e navegações entre secções
+
 > Hero - área responsável por apresentar brevemente o profissional
 
 
