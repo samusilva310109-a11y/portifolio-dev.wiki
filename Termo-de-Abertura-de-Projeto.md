@@ -34,17 +34,17 @@ Promover a imagem profissional do desenvolvedor apresentando projetos realizados
 
 O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem sobre o profissional e seus projetos e cursos:
 
-* > Header - deve conter nome do profissional e navegações entre secções
+* Header - deve conter nome do profissional e navegações entre secções
 
-* > Hero - área responsável por apresentar brevemente o profissional
+*  Hero - área responsável por apresentar brevemente o profissional
 
-* > Secção 1 - área responsável por apresentar habilidades e Stacks
+*  Secção 1 - área responsável por apresentar habilidades e Stacks
 
-* > Secção 2 - área responsável por apresentar projetos como API's com breve descrição
+*  Secção 2 - área responsável por apresentar projetos como API's com breve descrição
 
-* > Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
+*  Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
 
-* > Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
+*  Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
 
 # 4.1 Principais requisitos
 
@@ -83,5 +83,27 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
         </tbody>
     </table>
 
+## 6.1 Milestones
 
-
+<table>
+  <thead>
+    <tr>
+      <th>Millestone</th>
+      <th>Previsão</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+         <td>Revisão do Termo de Abertura de Projeto (TAP)</td>
+         <td>11/05/2026</td>
+      </tr>
+      <tr>
+         <td>Início do Desenvolvimento do portifólio</td>
+         <td>11/05/2026</td>
+      </tr>
+      <tr>
+         <td>Entrega do Portifólio e Deploy</td>
+         <td>11/05/2026</td>
+      </tr>    
+  </tbody>
+</table>
