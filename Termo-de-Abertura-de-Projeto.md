@@ -50,9 +50,9 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
 
 ### 4.2 Requisitos Funcionais  
 
-`RF-01: O portifólio deverá descrever brevemente sobre o profissional e apresentar seus projetos`
+**RF-01:** O portifólio deverá descrever brevemente sobre o profissional e apresentar seus projetos
 
-`RF-02: O portifólio conterá as seguintes secções: Header, Hero, Secções 1, 2 e 3, Footer`
+**RF-02:** O portifólio conterá as seguintes secções: Header, Hero, Secções 1, 2 e 3, Footer
 
 ## 5.1 Equipe de Projeto
 
@@ -74,11 +74,6 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
                 <td>Samuel Silva</td>
                 <td>Design</td>
                 <td>Idealizar o layout da página</td>
-            </tr>
-            <tr>
-                <td>Samuel Silva</td>
-                <td>Project Owner</td>
-                <td>Oferecer informações de como deve ser o projeto e seus requisitos</td>
             </tr>
         </tbody>
     </table>
@@ -103,7 +98,66 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
       </tr>
       <tr>
          <td>Entrega do Portifólio e Deploy</td>
-         <td>11/05/2026</td>
+         <td>13/05/2026</td>
       </tr>    
   </tbody>
 </table>
+
+## 7.1 Riscos e Mitigações
+
+<table>
+  <thead>
+    <tr>
+      <th>Risco</th>
+      <th>Mitigção</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+         <td>Atraso em entregas</td>
+         <td>Renegociação de prazo com o cliente</td>
+      </tr>
+      <tr>
+         <td>Desenvolvedor adoecer</td>
+         <td>
+             1. Contratar um novo desenvolvedor temporariamente - 
+             2. Paralizar deploys críticos afim de evitar bugs - 
+             3. Consultar documentação de funcionalidades, funcionamento de API's, etc - 
+             4. Alertar aos stakeholders paralização temporária do desenvolvedor
+         </td>
+      </tr>
+      <tr>
+         <td>Queda de energia</td>
+         <td>Garantir que o histórico de alterações do projeto esteja salvo</td>
+      </tr>    
+  </tbody>
+</table>
+
+## 8.1 Fluxo de caixa
+
+**Recurso Humano:**
+
+Considerando a média do preço/hora para cada profissional no Brasil e o nível de complexidade do Brasil, chegamos aos seguintes preços:
+
+Desenvolvedor Front-end Júnior Freelancer
+
+>  Valor Hora: R$60,00 X 4 horas = R$240,00
+
+Web Designer Júnior Freelancer
+
+> Valor Hora: R$60,00 X 4 horas = R$240,00
+
+Valor Total: R$ 480,00
+
+**Rescursos Tecnológicos:**
+
+> Hospedagem do Site na Hostnet Plano Premium: R$ 10,99 mensais X 12 meses = R$131,88
+
+### Total: R$611,88
+
+
+
+
+
+
+ 
