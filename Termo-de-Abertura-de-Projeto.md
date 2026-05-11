@@ -133,7 +133,11 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
   </tbody>
 </table>
 
-## 8.1 Fluxo de caixa
+## 8.1 Restrições e premissas
+
+O Desenvolvimento da Landing Page deve ser realizado utilizando as linguagens de marcação HTML e CSS para estruturação e estilização da página. 
+
+## 9.1 Fluxo de caixa
 
 **Recurso Humano:**
 
