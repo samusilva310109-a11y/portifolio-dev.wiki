@@ -32,10 +32,28 @@ Promover a imagem profissional do desenvolvedor apresentando projetos realizados
 
 # 3.1 Descrição do Projeto
 
-O portifólio conterá as seguintes secções:
+O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem sobre o profissional e seus projetos e cursos:
 
 > Header - deve conter nome do profissional e navegações entre secções
 
 > Hero - área responsável por apresentar brevemente o profissional
+
+> Secção 1 - área responsável por apresentar habilidades e Stacks
+
+> Secção 2 - área responsável por apresentar projetos como API's com breve descrição
+
+> Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
+
+> Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
+
+# 4.1 Principais requisitos
+
+### 4.2 Requisitos Funcionais  
+
+`RF-01: O portifólio deverá descrever brevemente sobre o profissional e apresentar seus projetos`
+
+`RF-02: O portifólio conterá as seguintes secções: Header, Hero, Secções 1, 2 e 3, Footer`
+
+
 
 
