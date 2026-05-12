@@ -12,13 +12,13 @@
   <tbody>
       <tr>
          <td>11/05/2026</td>
-         <td>Sameul Silva</td>
+         <td>Samuel Silva</td>
          <td>Criação da TAP</td>
          <td>1.0</td>
       </tr>
       <tr>
          <td>1/05/2026</td>
-         <td>Sameul Silva</td>
+         <td>Samuel Silva</td>
          <td>Atualização das tecnologias a serem utilizadas na secção de premissas e restrições</td>
          <td>2.0</td>
       </tr>
