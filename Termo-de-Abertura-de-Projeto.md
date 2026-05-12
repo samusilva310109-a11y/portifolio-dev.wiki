@@ -141,7 +141,7 @@ O Desenvolvimento da Landing Page deve ser realizado utilizando as linguagens de
 
 **Recurso Humano:**
 
-Considerando a média do preço/hora para cada profissional no Brasil e o nível de complexidade do Brasil, chegamos aos seguintes preços:
+Considerando a média do preço/hora para cada profissional no Brasil e o nível de complexidade do projeto, chegamos aos seguintes preços:
 
 Desenvolvedor Front-end Júnior Freelancer
 
