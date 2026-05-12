@@ -16,6 +16,12 @@
          <td>Criação da TAP</td>
          <td>1.0</td>
       </tr>
+      <tr>
+         <td>1/05/2026</td>
+         <td>Sameul Silva</td>
+         <td>Atualização das tecnologias a serem utilizadas na secção de premissas e restrições</td>
+         <td>2.0</td>
+      </tr>
   </tbody>
 </table>
 
@@ -135,7 +141,7 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
 
 ## 8.1 Restrições e premissas
 
-O Desenvolvimento da Landing Page deve ser realizado utilizando as linguagens de marcação HTML e CSS para estruturação e estilização da página. 
+O Desenvolvimento da Landing Page deve ser realizado utilizando as linguagens de marcação HTML e CSS para estruturação e estilização da página e Javascript para interações. 
 
 ## 9.1 Fluxo de caixa
 
