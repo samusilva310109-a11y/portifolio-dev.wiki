@@ -17,10 +17,16 @@
          <td>1.0</td>
       </tr>
       <tr>
-         <td>1/05/2026</td>
+         <td>12/05/2026</td>
          <td>Samuel Silva</td>
          <td>Atualização das tecnologias a serem utilizadas na secção de premissas e restrições</td>
          <td>2.0</td>
+      </tr>
+      <tr>
+         <td>18/05/2026</td>
+         <td>Samuel Silva</td>
+         <td>Atualização na seção de descrição do projeto e no prazo de entrega do portifólio</td>
+         <td>3.0</td>
       </tr>
   </tbody>
 </table>
