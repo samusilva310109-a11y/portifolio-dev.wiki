@@ -44,13 +44,17 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
 
 *  Hero - área responsável por apresentar brevemente o profissional
 
-*  Secção 1 - área responsável por apresentar habilidades e Stacks
+*  Secção 1 - (Sobre mim) área responsável por apresentar o profissional com mais detalhes
 
-*  Secção 2 - área responsável por apresentar projetos como API's com breve descrição
+*  Secção 2 - (Habilidades e Tecnologias) área responsável por apresentar habilidades e Stacks
 
-*  Secção 3 - área responsável por conter cursos extracurriculares desenvolvidos
+*  Secção 3 - (Trajetória) área responsável por apresentar a trajetória do profissional
 
-*  Footer - área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
+*  Secção 4 - (Projetos) área responsável por apresentar projetos como API's com breve descrição
+
+*  Secção 5 - (Cursos) área responsável por conter cursos extracurriculares desenvolvidos
+
+*  Footer - (Contato) área responsável por conter redes de comunicação com o profissional, sendo elas: Linkedin, Email, Telefone
 
 # 4.1 Principais requisitos
 
@@ -104,7 +108,7 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
       </tr>
       <tr>
          <td>Entrega do Portifólio e Deploy</td>
-         <td>13/05/2026</td>
+         <td>20/05/2026</td>
       </tr>    
   </tbody>
 </table>
@@ -115,7 +119,7 @@ O portifólio conterá seis áreas, sendo quatro responsáveis por apresentarem 
   <thead>
     <tr>
       <th>Risco</th>
-      <th>Mitigção</th>
+      <th>Mitigação</th>
     </tr>
   </thead>
   <tbody>
